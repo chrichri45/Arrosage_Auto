@@ -4,8 +4,8 @@
 //******************************************************************************************************
 
 #include <WiFi.h>
-#include <HTTPClient.h>
-#include <WiFiClientSecure.h>
+#include <HTTPClient.h>                  // Librairie :   HTTPClient
+#include <WiFiClientSecure.h>            // Librairie :   WiFiClientSecure
 #include <time.h>
 
 // ==========================================
@@ -17,11 +17,13 @@
 // ==========================================
 // CONFIGURATION WI-FI & GOOGLE SHEETS
 // ==========================================
-const char* ssid     = "XXXXXX";
-const char* password = "YYYYYY";
+const char* ssid     = "XXXXXX";        // Renseigner votre nom de réseau WiFi
+const char* password = "YYYYYY";        // Renseigner votre mot de passe WiFi
 
-const char* SCRIPT_EXEC_URL = "YOUR GOOGLE SHEET URL /exec";
-const char* SECRET_TOKEN    = "YOUR SECRET TOKEN";
+
+const char* SCRIPT_EXEC_URL = "YOUR GOOGLE SHEET URL /exec";        // Copier/coller l'URL de votre Google sheet
+const char* SECRET_TOKEN    = "OUR SECRET TOKEN";                   // Renseigner le code secret de votre Google sheet
+
 
 // ==========================================
 // CONFIGURATION HEURE FRANCE (ÉTÉ / HIVER)
